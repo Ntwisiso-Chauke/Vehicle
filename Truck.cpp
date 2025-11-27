@@ -19,5 +19,13 @@ void Truck::print() const {
 }
 
 Truck & Truck::operator=(const Truck &otherTruck) {
-    /* Add your code here */
+
+    if(this == &otherTruck) {
+        return *this;
+    }
+
+    
+
+    return *this;
+
 }
