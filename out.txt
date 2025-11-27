@@ -1,0 +1,3 @@
+Make: Scania
+Model: R500
+Number of wheels: 6
